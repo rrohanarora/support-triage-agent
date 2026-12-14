@@ -1,0 +1,45 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Secrets & environment files (NEVER commit real keys)
+.env
+.env.local
+*.env
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Local runtime databases & logs
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+data_local/
+logs/
+*.log
+
+# Test & lint caches
+.pytest_cache/
+.ruff_cache/
+
+# Terraform state & secrets
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
